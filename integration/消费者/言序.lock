@@ -1,21 +1,21 @@
 lock_version = 2
 manifest_checksum = "b4abbdd5ca9ea026a42cfd03afc8dc8d86990d16334012d5b0b1c46976ec18a3"
-target = "aarch64-apple-darwin"
-generator = "1.1.8"
+target = "x86_64-unknown-linux-gnu"
+generator = "1.1.12"
 
 [root_dependencies]
-"言韧" = "言韧@1.0.0#e526f172db95-cd0ac68482a8e8e4"
+"言韧" = "言韧@1.0.0#e526f172db95-ca7ea08e782cf141"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "言韧@1.0.0#e526f172db95-cd0ac68482a8e8e4"
+id = "言韧@1.0.0#e526f172db95-ca7ea08e782cf141"
 name = "言韧"
 version = "1.0.0"
 source = "path:../.."
-checksum = "cd0ac68482a8e8e4698699fd7a2f8d9e95226b1c6aec664220d690413d84bb65"
+checksum = "ca7ea08e782cf1410d8fbc91b8cfd5047f976fde0a0265411ec715b275002cee"
 entry = "src/言韧.yx"
-target = "aarch64-apple-darwin"
+target = "x86_64-unknown-linux-gnu"
 minimum_yanxu = ">=1.1.6"
 
 [package.dependencies]
