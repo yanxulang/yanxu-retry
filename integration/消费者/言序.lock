@@ -4,16 +4,16 @@ target = "x86_64-unknown-linux-gnu"
 generator = "2.0.0"
 
 [root_dependencies]
-"言韧" = "言韧@2.0.0#e526f172db95-edc0fe2bf12f544d"
+"言韧" = "言韧@2.0.0#e526f172db95-e1f909d2b8e2c655"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "言韧@2.0.0#e526f172db95-edc0fe2bf12f544d"
+id = "言韧@2.0.0#e526f172db95-e1f909d2b8e2c655"
 name = "言韧"
 version = "2.0.0"
 source = "path:../.."
-checksum = "edc0fe2bf12f544de479252e3ad5a88a6b37e96955fc88cfdc1adcc77a8ae2ea"
+checksum = "e1f909d2b8e2c655d33edfd51eafed45ced1a10d43f1255b90b8443ce654264e"
 entry = "src/言韧.yx"
 target = "x86_64-unknown-linux-gnu"
 minimum_yanxu = ">=2.0.0"
