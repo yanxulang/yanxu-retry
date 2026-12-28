@@ -1,22 +1,22 @@
 lock_version = 2
-manifest_checksum = "b4abbdd5ca9ea026a42cfd03afc8dc8d86990d16334012d5b0b1c46976ec18a3"
+manifest_checksum = "ae2557b00ecc996bf98efb0001dd55f86af6d0276d4d8dd5836bdca0070dbce3"
 target = "x86_64-unknown-linux-gnu"
-generator = "1.1.12"
+generator = "2.0.0"
 
 [root_dependencies]
-"言韧" = "言韧@1.0.0#e526f172db95-ca7ea08e782cf141"
+"言韧" = "言韧@2.0.0#e526f172db95-edc0fe2bf12f544d"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "言韧@1.0.0#e526f172db95-ca7ea08e782cf141"
+id = "言韧@2.0.0#e526f172db95-edc0fe2bf12f544d"
 name = "言韧"
-version = "1.0.0"
+version = "2.0.0"
 source = "path:../.."
-checksum = "ca7ea08e782cf1410d8fbc91b8cfd5047f976fde0a0265411ec715b275002cee"
+checksum = "edc0fe2bf12f544de479252e3ad5a88a6b37e96955fc88cfdc1adcc77a8ae2ea"
 entry = "src/言韧.yx"
 target = "x86_64-unknown-linux-gnu"
-minimum_yanxu = ">=1.1.6"
+minimum_yanxu = ">=2.0.0"
 
 [package.dependencies]
 
